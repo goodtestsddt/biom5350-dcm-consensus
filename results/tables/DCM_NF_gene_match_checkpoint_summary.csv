@@ -1,0 +1,6 @@
+measure,count
+Genes tested in GSE5406,12650
+Genes tested in GSE42955 raw-CEL/RMA,18865
+Entrez IDs present in both tables,11972
+GSE5406 IDs absent from GSE42955,678
+GSE42955 IDs absent from GSE5406,6893
