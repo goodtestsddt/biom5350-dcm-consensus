@@ -13,4 +13,4 @@ Where the table: biom5350-dcm-consensus/results/tables/
 
 AI use. Tool and model I used: GPT-6-luna, 12/03/2026, I used this tool for making a plan, analyzing the datasets, and further comparasion between two datasts.
 
-Limitations and trust. Three short lists: what you verified yourself, what you tested by rerunning, and what you took on faith.
+Limitations and trust. Three short lists: I verified the log2 fold change, and I rerun 3 notebook by myself, the rest of the thing I believe what AI did
