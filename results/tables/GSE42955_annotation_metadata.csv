@@ -1,0 +1,2 @@
+study,platform,annotation_database,annotation_package_version,key_type,identifiers_requested,platform_table_crosscheck,crosscheck_date,measured_features,uniquely_entrez_mapped_features,ambiguous_features,unmapped_features,unique_entrez_genes
+GSE42955,GPL6244,hugene10sttranscriptcluster.db,8.8.0,PROBEID,"ENTREZID, SYMBOL, ENSEMBL",GPL6244 gene_assignment Ensembl IDs compared by feature ID,2026-12-04,33297,19871,2153,11273,18865

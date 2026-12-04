@@ -1,0 +1,4 @@
+result_set,n_genes
+Shared tested genes,11972
+Same direction and BH < 0.05 in both,7
+Strict consensus,1

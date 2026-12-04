@@ -1,0 +1,4 @@
+variable,available_in_sample_metadata,model_use,note
+age,FALSE,not included,No sample-level age field found in the GEO metadata inspected
+sex,TRUE,not included,All 29 GEO sample records report male; no within-series variation
+batch,FALSE,not included,No sample-level batch field found in the GEO metadata inspected
