@@ -1,0 +1,2 @@
+platform,annotation_source,annotation_version,GEO_platform_file,package_mapping_is_primary
+GPL96,hgu133a.db,3.13.0,data/raw/GPL96.txt,TRUE
